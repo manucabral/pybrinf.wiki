@@ -10,3 +10,15 @@ This project is just started, currently in development.
 - Detects your default browser
 - Use any installed browser 
 - Get downloads or history
+
+## Supported browsers
+- Google Chrome
+- Mozilla Firefox
+- Microsoft Edge
+- Yandex Browser
+- Brave Browser
+- Vivaldi
+- Opera
+
+## Supported platforms
+- Windows
