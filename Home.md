@@ -6,7 +6,7 @@ This project is just started, currently in development.
 **Important** only supports Windows.
 
 ## Main features
-- Supports [popular browsers]()
+- Supports popular browsers
 - Detects your default browser
 - Use any installed browser 
 - Get downloads or history
