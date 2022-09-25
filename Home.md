@@ -10,9 +10,3 @@ This project is just started, currently in development.
 - Detects your default browser
 - Use any installed browser 
 - Get downloads or history
-
-## Install
-Clone the repository
-```bash
-git clone https://github.com/manucabral/pybrinf.git
-```
