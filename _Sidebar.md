@@ -1,0 +1,1 @@
+- [Quick start](https://github.com/manucabral/pybrinf/wiki/Quick-start)
