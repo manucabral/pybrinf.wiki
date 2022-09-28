@@ -10,6 +10,8 @@ This project is just started, currently in development.
 - Detects your default browser
 - Use any installed browser 
 - Get downloads or history
+- Get browser Sessions
+- Get current browser tab
 
 ## Supported browsers
 - Google Chrome
