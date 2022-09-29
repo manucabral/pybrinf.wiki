@@ -37,7 +37,7 @@ browser.set_local_path('path')
 browser.set_app_path('path')
 ```
 
-## Downloads
+## History and Downloads
 Let's get all downloads from all installed browsers.
 
 Important! Apply limit if you don't want performance issues.
@@ -53,5 +53,31 @@ downloads = brinf.downloads(limit=10, offset=5, exclude=['chrome', 'edge'])
 # exclude only chrome browser
 downloads = brinf.downloads(exclude='chrome')
 ```
+Same applies on get all History.
+```py
+history = brinf.history()
+for item in history:
+    print(item.url, item.last_visit, item.browser)
+```
 
+## Browser Session
+Let's get last Session from a chromium browser, for now Firefox is not supported.
 
+Important! if you do not have privileges when executing your script, you will get an access denied error. 
+
+Solve it closing the browser or just execute the close() method.
+```py
+default_browser = brinf.default_browser
+# default_browser.close()
+session = defalt_browser.session()
+```
+Now you cant get last updated Tabs.
+```py
+for tab in session.tabs():
+    print(tab.url, tab.active, tab.pinned)
+```
+Also get the current tab
+```py
+tab = session.current_tab
+print(tab.url, tab.title)
+```
