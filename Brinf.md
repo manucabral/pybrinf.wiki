@@ -9,7 +9,7 @@ _class_ pybrinf.**Brinf**
 - ### `default_browser`
   Get the default browser instance.
 
-  **Returns** -> [Browser]()
+  **Returns** -> _class_ pybrinf.[Browser]()
 ## Methods
 - ### `init()`
   Initializes the package, must be called before using any other methods of the class.
@@ -22,7 +22,7 @@ _class_ pybrinf.**Brinf**
 - ### `installed_browsers()`
   Get a list of all installed browsers in your system.
 
-  **Returns** -> list[[Browser]()]
+  **Returns** -> [_class_ pybrinf.[Browser]()]
 
 - ### `browser()`
   Get a browser instance from the name.
@@ -32,7 +32,7 @@ _class_ pybrinf.**Brinf**
   **Arguments**
   - name _(str)_: The name of the browser.
 
-  **Returns** -> [Browser]()
+  **Returns** -> _class_ pybrinf.[Browser]()
 
 - ### `history()`
   Get the history of all installed browsers.
@@ -45,7 +45,7 @@ _class_ pybrinf.**Brinf**
   - limit _(int)_: The maximum number of history items for each browser.
   - offset _(int)_: The offset of the history items for each browser.
 
-  **Returns** -> list[[History]()]
+  **Returns** -> [_class_ pybrinf.item.[History]()]
 
 - ### `downloads()`
   Get the downloads of all installed browsers.
@@ -58,4 +58,4 @@ _class_ pybrinf.**Brinf**
   - limit _(int)_: The maximum number of download items for each browser.
   - offset _(int)_: The offset of the download items for each browser.
 
-  **Returns** -> list[[Downloaded]()]
+  **Returns** -> [_class_ pybrinf.item.[Downloaded]()]
