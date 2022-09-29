@@ -1,4 +1,4 @@
 - [Brinf](https://github.com/manucabral/pybrinf/wiki/Brinf)
-- [Browser]()
+- [Browser](https://github.com/manucabral/pybrinf/wiki/Browser)
 - [History]()
 - [Downloaded]()
