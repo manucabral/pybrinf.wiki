@@ -15,12 +15,20 @@ This project is just started, currently in development.
 
 ## Supported browsers
 - Google Chrome
+  - _Supports Windows and Linux._
 - Mozilla Firefox
+  - _Supports Windows and Linux._
 - Microsoft Edge
+  - _Supports Windows._
 - Yandex Browser
+  - _Supports Windows._
 - Brave Browser
+  - _Supports Windows._
 - Vivaldi
+  - _Supports Windows._
 - Opera
+  - _Supports Windows._
 
 ## Supported platforms
 - Windows
+- Linux
