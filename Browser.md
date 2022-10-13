@@ -59,7 +59,7 @@ _class_ pybrinf.**Browser**
 
   **Returns** -> bool
 - ### `session()`
-  Get the last session of the browser.
+  Get the last session of the browser. Only chromium browsers are supported for now.
 
   IMPORTANT: If you get an access denied error, close the browser and try it again.
 
