@@ -25,7 +25,10 @@ browser = brinf.default_browser
 # use another installed browser
 browser = brinf.browser('edge')
 ```
-if you want to know what browsers are supported, [click here](https://github.com/manucabral/pybrinf/wiki#supported-browsers)
+if you want to know what browsers are supported, [click here](https://github.com/manucabral/pybrinf/wiki#supported-browsers) or use the following code.
+```py
+print(brinf.supported_browsers)
+```
 
 ### Important
 if you have changed the local path of the browser you need to set it.
