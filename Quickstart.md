@@ -71,7 +71,7 @@ default_browser = brinf.default_browser
 # default_browser.close()
 session = defalt_browser.session()
 ```
-Now you cant get last updated Tabs.
+Now you can get last updated Tabs.
 ```py
 for tab in session.tabs():
     print(tab.url, tab.active, tab.pinned)
@@ -81,3 +81,34 @@ Also get the current tab
 tab = session.current_tab
 print(tab.url, tab.title)
 ```
+
+## Dev tools
+Let's enable dev tools mode for a chromium browser.
+
+```py
+browser = brinf.default_browser
+
+# if the browser is running close it!
+if browser.running:
+    browser.close() 
+
+# let's enable dev tools
+browser.dev_tools = True # or browser.dev_tools(True)
+
+# opens the browser with dev tools enable
+browser.open()
+```
+
+Now we can get the current tabs without using session.
+```py
+# let's get all tabs
+tabs = browser.tabs()
+
+# you can iterate
+for tab in tabs:
+    print(tab.url)
+
+# or get the active tab
+active_tab = tabs[0]
+```
+> NOTE: the first element is the current active tab.
