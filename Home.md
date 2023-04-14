@@ -16,18 +16,26 @@ This project is just started, currently in development.
 ## Supported browsers
 - Google Chrome
   - _Supports Windows and Linux._
+  - Key: **chrome**
 - Mozilla Firefox
   - _Supports Windows and Linux._
+  - Key: **firefox**
 - Microsoft Edge
   - _Supports Windows._
+  - Key: **edge**
 - Yandex Browser
   - _Supports Windows._
+  - Key: **yandex**
 - Brave Browser
   - _Supports Windows._
+  - Key: **brave**
 - Vivaldi
   - _Supports Windows._
+  - Key: **vivaldi**
 - Opera
   - _Supports Windows._
+  - Key: **opera**
+
 
 ## Supported platforms
 - Windows
