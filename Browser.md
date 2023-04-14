@@ -99,3 +99,9 @@ _class_ pybrinf.**Browser**
   - value _(bool)_: The value to define.
 
   **Returns** -> _None_
+- ### `tabs()`
+  Get the list of tabs from the browser in dev tools mode.
+
+  IMPORTANT: The browser should be open with dev tools enable.
+
+  **Returns** -> [_class_ pybrinf.item.[Tab]()]
