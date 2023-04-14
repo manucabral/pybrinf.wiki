@@ -52,7 +52,7 @@ _class_ pybrinf.**Browser**
 
   **Returns** -> _None_
 - ### `open()`
-  Open the url in the browser.
+  Opens a website in the browser (new window).
 
   **Arguments**
   - url_(str)_: The url to open.
