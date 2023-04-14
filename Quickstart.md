@@ -50,6 +50,7 @@ You can apply a limit and offset or exclude browsers
 ```py
 # apply limit, offset and exclude chrome and edge browsers
 downloads = brinf.downloads(limit=10, offset=5, exclude=['chrome', 'edge'])
+
 # exclude only chrome browser
 downloads = brinf.downloads(exclude='chrome')
 ```
@@ -68,7 +69,8 @@ Important! if you do not have privileges when executing your script, you will ge
 Solve it closing the browser or just execute the close() method.
 ```py
 default_browser = brinf.default_browser
-# default_browser.close()
+if default_browser.running:
+    default_browser.close()
 session = defalt_browser.session()
 ```
 Now you can get last updated Tabs.
@@ -99,7 +101,7 @@ browser.dev_tools = True # or browser.dev_tools(True)
 browser.open()
 ```
 
-Now we can get the current tabs without using session.
+Now we can get the current tabs without using a browser session.
 ```py
 # let's get all tabs
 tabs = browser.tabs()
