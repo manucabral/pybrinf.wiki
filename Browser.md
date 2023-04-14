@@ -30,6 +30,10 @@ _class_ pybrinf.**Browser**
   Check if the browser is installed in your system.
 
   **Returns** -> bool
+- ### `dev_tools`
+  Get the dev tools status of the browser.
+
+  **Returns** -> bool
 - ### `running`
   Check if the browser is running in your system.
 
@@ -88,13 +92,10 @@ _class_ pybrinf.**Browser**
   - offset _(int)_: The offset of the items to get.
 
   **Returns** -> [_class_ pybrinf.item.[Downloaded]()]
-- ### `history()`
-  Get the list of history items from the browser.
-
-  IMPORTANT: Limit the number of results to avoid performance issues.
+- ### `dev_tools()`
+  Set the dev tools status of the browser.
 
   **Arguments**
-  - limit _(int)_: The limit of the items to get.
-  - offset _(int)_: The offset of the items to get.
+  - value _(bool)_: The value to define.
 
-  **Returns** -> [_class_ pybrinf.item.[History]()]
+  **Returns** -> _None_
