@@ -31,10 +31,10 @@ if you want to know what browsers are supported, [click here](https://github.com
 if you have changed the local path of the browser you need to set it.
 ```py
 # setting local path
-browser.set_local_path('path')
+browser.set_local_path('C:\Users\yeah\...')
 
 # setting executable path
-browser.set_app_path('path')
+browser.set_app_path('C:\Users\yeah\...')
 ```
 
 ## History and Downloads
