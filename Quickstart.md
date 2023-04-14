@@ -87,6 +87,7 @@ print(tab.url, tab.title)
 ## Dev tools
 Let's enable dev tools mode for a chromium browser.
 
+With dev tools enable you can get the current tabs without using a browser session. Keep in mind that it is still in development.
 ```py
 browser = brinf.default_browser
 
@@ -101,16 +102,14 @@ browser.dev_tools = True # or browser.dev_tools(True)
 browser.open()
 ```
 
-Now we can get the current tabs without using a browser session.
+Let's get all current tabs
 ```py
-# let's get all tabs
+
 tabs = browser.tabs()
 
-# you can iterate
 for tab in tabs:
     print(tab.url)
 
-# or get the active tab
 active_tab = tabs[0]
 ```
 > NOTE: the first element is the current active tab.
