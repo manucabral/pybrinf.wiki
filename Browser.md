@@ -70,7 +70,7 @@ _class_ pybrinf.**Browser**
   **Returns** -> _class_ pybrinf.[Session]()
 
 - ### `history()`
-  Get the history of all installed browsers.
+  Get the history of the browser.
 
   IMPORTANT: Limit the number of results to avoid performance issues.
 
