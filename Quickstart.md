@@ -69,7 +69,7 @@ Let's get last Session from a chromium browser, for now Firefox is not supported
 
 Important! if you do not have privileges when executing your script, you will get an access denied error. 
 
-Solve it closing the browser or just execute the close() method.
+Solve it running your python script as an administrator or closing the browser using the close() method.
 ```py
 default_browser = brinf.default_browser
 if default_browser.running:
@@ -86,8 +86,6 @@ Also get the current tab
 tab = session.current_tab
 print(tab.url, tab.title)
 ```
-
-Or run your python script as an administrator.
 
 ## Dev tools
 Let's enable dev tools mode for a chromium browser.
