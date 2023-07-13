@@ -87,6 +87,8 @@ tab = session.current_tab
 print(tab.url, tab.title)
 ```
 
+Or run your python script as an administrator.
+
 ## Dev tools
 Let's enable dev tools mode for a chromium browser.
 
